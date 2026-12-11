@@ -1,0 +1,46 @@
+{
+  "rows": {
+    "neutral": 2000,
+    "charged": 8000,
+    "response": 8000
+  },
+  "n_surfaces": 500,
+  "source_sha256": {
+    "neutral": "dce8e209f98de8e12d763a9c114ab1a1c166002b15056029bf82bbf5dbc81273",
+    "charged": "845b515c691c0d421c20ba46ad0058f7c76a096f853cd9558f9259a01baa5642"
+  },
+  "angles_unit": "degree",
+  "energy_unit": "kcal/mol",
+  "distance_unit": "unit repeat-to-repeat bond length",
+  "source_parameter_order": {
+    "neutral": [
+      "phi1_code",
+      "phi2_code",
+      "Ed",
+      "Eb",
+      "Epi",
+      "chain_theta"
+    ],
+    "charged": [
+      "phi1_code",
+      "phi2_code",
+      "Ed",
+      "Eb",
+      "t0",
+      "Epi",
+      "chain_theta"
+    ]
+  },
+  "coordinate_mapping": "Phi_1=phi2_code (130..180); Phi_2=phi1_code (0..50)",
+  "property_source_indices": {
+    "lambda_c": 0,
+    "l": 2,
+    "m": 1,
+    "lambda_p": 3,
+    "Rg": 4,
+    "mean_Ree2": 5
+  },
+  "Ree_definition": "sqrt(source mean_Ree2); source std_Ree2 is not a standard deviation of Ree",
+  "stored_std_note": "Retained without reinterpretation; original SD/SE and effective independence are not established. Not fitting weights.",
+  "fold_design": "5 surface-grouped folds, shuffled seed 20261004; variants of a surface never split across folds"
+}

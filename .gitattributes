@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.tex text eol=lf
+*.ipynb text eol=lf
+*.npz binary
+*.npy binary
+01_dft_parameterization/data/orca_examples/PT/** -text -whitespace
+01_dft_parameterization/data/raw_scans/** -text -whitespace

@@ -1,0 +1,19 @@
+{
+  "mode": "robustness",
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "scipy": "1.15.3",
+  "sklearn": "1.6.1",
+  "dataset_sha256": "5e4885407e4eccdcdc8973b7bcd544b151bbd1f2e7a300ece69475de534e740c",
+  "final_config_sha256": "1109048a43de01b57ad58835336be9e7e22f779cd1651007ae684862d7dc1ed7",
+  "source_sha256": {
+    "02_tbmd_simulation/src/tbmd/analysis.py": "78ca8bad7b56713862d6182cebe96f1cd24c072ce189f24f6e89703d9c9980fc",
+    "03_grid_pls/src/_tbmd_pls/datasets.py": "50f5eaa8a077fdc55715da16def767f0735f09b3e52fd1b34ee75d8579f5f5a0",
+    "03_grid_pls/src/_tbmd_pls/pls.py": "dd8ae46761337d3fdd8d926f3408767c3c40ad7d2f01b0cd70d51a9e2fb53f89",
+    "03_grid_pls/src/_tbmd_pls/workflows.py": "b8f637853796807bd4948bb5c62bb9f928040b2f60e432abdce6280082cd4e7c",
+    "03_grid_pls/src/_tbmd_pls/robustness.py": "854b0e536eb9d19c01b41b530417e25762e4ef026aa3332e752c0bed4608dbea"
+  },
+  "coordinate_definition": "raw manuscript Phi_1/Phi_2",
+  "selection": "physical MSE one-SE preference; outer 5/inner 4 surface folds",
+  "scope": "All target representations tested equally for every property; final baseline used for paired contrasts."
+}

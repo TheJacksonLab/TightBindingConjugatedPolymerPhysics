@@ -1,0 +1,109 @@
+dataset,property,check,max_prediction_error,passed
+neutral,lambda_c,"independent full fit, OOF, metrics and exported projections",0.0,True
+neutral,lambda_c,independent ablation Phi_1,1.1102230246251565e-16,True
+neutral,lambda_c,independent ablation Phi_2,0.0,True
+neutral,lambda_c,independent ablation Ed,5.551115123125783e-17,True
+neutral,lambda_c,independent ablation Eb,1.1102230246251565e-16,True
+neutral,lambda_c,independent ablation Epi,0.0,True
+neutral,l,"independent full fit, OOF, metrics and exported projections",0.0,True
+neutral,l,independent ablation Phi_1,0.0,True
+neutral,l,independent ablation Phi_2,1.1102230246251565e-16,True
+neutral,l,independent ablation Ed,1.1102230246251565e-16,True
+neutral,l,independent ablation Eb,1.1102230246251565e-16,True
+neutral,l,independent ablation Epi,0.0,True
+neutral,m,"independent full fit, OOF, metrics and exported projections",0.0,True
+neutral,m,independent ablation Phi_1,5.551115123125783e-17,True
+neutral,m,independent ablation Phi_2,8.326672684688674e-17,True
+neutral,m,independent ablation Ed,6.938893903907228e-17,True
+neutral,m,independent ablation Eb,5.551115123125783e-17,True
+neutral,m,independent ablation Epi,8.326672684688674e-17,True
+neutral,lambda_p,"independent full fit, OOF, metrics and exported projections",0.0,True
+neutral,lambda_p,independent ablation Phi_1,5.551115123125783e-17,True
+neutral,lambda_p,independent ablation Phi_2,0.0,True
+neutral,lambda_p,independent ablation Ed,8.326672684688674e-17,True
+neutral,lambda_p,independent ablation Eb,8.326672684688674e-17,True
+neutral,lambda_p,independent ablation Epi,2.7755575615628914e-17,True
+neutral,Ree,"independent full fit, OOF, metrics and exported projections",0.0,True
+neutral,Ree,independent ablation Phi_1,0.0,True
+neutral,Ree,independent ablation Phi_2,0.0,True
+neutral,Ree,independent ablation Ed,0.0,True
+neutral,Ree,independent ablation Eb,1.1102230246251565e-16,True
+neutral,Ree,independent ablation Epi,0.0,True
+neutral,Rg,"independent full fit, OOF, metrics and exported projections",0.0,True
+neutral,Rg,independent ablation Phi_1,8.326672684688674e-17,True
+neutral,Rg,independent ablation Phi_2,2.7755575615628914e-17,True
+neutral,Rg,independent ablation Ed,1.1102230246251565e-16,True
+neutral,Rg,independent ablation Eb,5.551115123125783e-17,True
+neutral,Rg,independent ablation Epi,5.551115123125783e-17,True
+charged,lambda_c,"independent full fit, OOF, metrics and exported projections",0.0,True
+charged,lambda_c,independent ablation Phi_1,0.0,True
+charged,lambda_c,independent ablation Phi_2,0.0,True
+charged,lambda_c,independent ablation Ed,0.0,True
+charged,lambda_c,independent ablation Eb,0.0,True
+charged,lambda_c,independent ablation Epi,2.220446049250313e-16,True
+charged,l,"independent full fit, OOF, metrics and exported projections",0.0,True
+charged,l,independent ablation Phi_1,0.0,True
+charged,l,independent ablation Phi_2,2.220446049250313e-16,True
+charged,l,independent ablation Ed,2.220446049250313e-16,True
+charged,l,independent ablation Eb,0.0,True
+charged,l,independent ablation Epi,0.0,True
+charged,m,"independent full fit, OOF, metrics and exported projections",0.0,True
+charged,m,independent ablation Phi_1,0.0,True
+charged,m,independent ablation Phi_2,2.7755575615628914e-17,True
+charged,m,independent ablation Ed,8.326672684688674e-17,True
+charged,m,independent ablation Eb,8.326672684688674e-17,True
+charged,m,independent ablation Epi,8.326672684688674e-17,True
+charged,lambda_p,"independent full fit, OOF, metrics and exported projections",0.0,True
+charged,lambda_p,independent ablation Phi_1,5.551115123125783e-17,True
+charged,lambda_p,independent ablation Phi_2,2.7755575615628914e-17,True
+charged,lambda_p,independent ablation Ed,2.7755575615628914e-17,True
+charged,lambda_p,independent ablation Eb,5.551115123125783e-17,True
+charged,lambda_p,independent ablation Epi,5.551115123125783e-17,True
+charged,Ree,"independent full fit, OOF, metrics and exported projections",0.0,True
+charged,Ree,independent ablation Phi_1,0.0,True
+charged,Ree,independent ablation Phi_2,0.0,True
+charged,Ree,independent ablation Ed,0.0,True
+charged,Ree,independent ablation Eb,0.0,True
+charged,Ree,independent ablation Epi,0.0,True
+charged,Rg,"independent full fit, OOF, metrics and exported projections",0.0,True
+charged,Rg,independent ablation Phi_1,5.551115123125783e-17,True
+charged,Rg,independent ablation Phi_2,0.0,True
+charged,Rg,independent ablation Ed,1.1102230246251565e-16,True
+charged,Rg,independent ablation Eb,5.551115123125783e-17,True
+charged,Rg,independent ablation Epi,1.1102230246251565e-16,True
+response,lambda_c,"independent full fit, OOF, metrics and exported projections",0.0,True
+response,lambda_c,independent ablation Phi_1,2.220446049250313e-16,True
+response,lambda_c,independent ablation Phi_2,2.220446049250313e-16,True
+response,lambda_c,independent ablation Ed,2.220446049250313e-16,True
+response,lambda_c,independent ablation Eb,0.0,True
+response,lambda_c,independent ablation Epi,0.0,True
+response,l,"independent full fit, OOF, metrics and exported projections",0.0,True
+response,l,independent ablation Phi_1,4.440892098500626e-16,True
+response,l,independent ablation Phi_2,0.0,True
+response,l,independent ablation Ed,0.0,True
+response,l,independent ablation Eb,0.0,True
+response,l,independent ablation Epi,2.220446049250313e-16,True
+response,m,"independent full fit, OOF, metrics and exported projections",0.0,True
+response,m,independent ablation Phi_1,8.326672684688674e-17,True
+response,m,independent ablation Phi_2,0.0,True
+response,m,independent ablation Ed,1.3877787807814457e-17,True
+response,m,independent ablation Eb,5.551115123125783e-17,True
+response,m,independent ablation Epi,1.3877787807814457e-17,True
+response,lambda_p,"independent full fit, OOF, metrics and exported projections",0.0,True
+response,lambda_p,independent ablation Phi_1,0.0,True
+response,lambda_p,independent ablation Phi_2,5.551115123125783e-17,True
+response,lambda_p,independent ablation Ed,4.163336342344337e-17,True
+response,lambda_p,independent ablation Eb,9.71445146547012e-17,True
+response,lambda_p,independent ablation Epi,5.551115123125783e-17,True
+response,Ree,"independent full fit, OOF, metrics and exported projections",0.0,True
+response,Ree,independent ablation Phi_1,0.0,True
+response,Ree,independent ablation Phi_2,0.0,True
+response,Ree,independent ablation Ed,0.0,True
+response,Ree,independent ablation Eb,0.0,True
+response,Ree,independent ablation Epi,2.220446049250313e-16,True
+response,Rg,"independent full fit, OOF, metrics and exported projections",0.0,True
+response,Rg,independent ablation Phi_1,0.0,True
+response,Rg,independent ablation Phi_2,5.551115123125783e-17,True
+response,Rg,independent ablation Ed,5.551115123125783e-17,True
+response,Rg,independent ablation Eb,5.551115123125783e-17,True
+response,Rg,independent ablation Epi,0.0,True

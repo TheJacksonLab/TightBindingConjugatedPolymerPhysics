@@ -1,0 +1,57 @@
+{
+  "polymers": {
+    "PT": {
+      "t0": -30.32904597,
+      "K": [
+        0.7421607,
+        1.63574731,
+        0.14126543,
+        -0.84644792
+      ],
+      "inertia": 245000.0,
+      "Theta_d": 151.319999,
+      "Phi_1": 154.22913392,
+      "Phi_2": 34.7065626
+    },
+    "P3MT": {
+      "t0": -32.22830841,
+      "K": [
+        0.10642961,
+        0.06358435,
+        0.31319689,
+        -1.04230805
+      ],
+      "inertia": 557000,
+      "Theta_d": 150.4942335,
+      "Phi_1": 138.35372909,
+      "Phi_2": 46.88317966
+    },
+    "P3ET": {
+      "t0": -29.36914638,
+      "K": [
+        0.61286277,
+        -0.61911944,
+        0.03038312,
+        -0.93143387
+      ],
+      "inertia": 990000,
+      "Theta_d": 150.1145095,
+      "Phi_1": 132.19883384,
+      "Phi_2": 51.88395017
+    },
+    "P3MOT": {
+      "t0": -31.52539149,
+      "K": [
+        0.05917862,
+        2.94449334,
+        0.05797744,
+        -0.15452604
+      ],
+      "inertia": 1101000,
+      "Theta_d": 152.258357,
+      "Phi_1": 180.0,
+      "Phi_2": 0.0
+    }
+  },
+  "provenance": "Production parameters from the four sf_MC simulations. The neutral OPLS coefficients and t0 are verified against the DFT scan fits. Inertia is calculated from the neutral repeat-unit fragment and rounded to the nearest 1000 kcal/mol fs^2. Theta_d is averaged over the two central rings in the +1 optimized hexamer. Manuscript descriptor names and reference angles follow PT_family_reference.csv."
+}

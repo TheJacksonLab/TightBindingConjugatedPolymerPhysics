@@ -1,0 +1,37 @@
+dataset,property,check,max_abs_prediction_error
+neutral,lambda_c,Phi_1 affine reflection,2.2204460492503131e-15
+neutral,lambda_c,signed cosine vs absolute cosine on sampled ranges,0
+neutral,l,Phi_1 affine reflection,2.2204460492503131e-15
+neutral,l,signed cosine vs absolute cosine on sampled ranges,0
+neutral,m,Phi_1 affine reflection,4.4408920985006262e-16
+neutral,m,signed cosine vs absolute cosine on sampled ranges,0
+neutral,lambda_p,Phi_1 affine reflection,4.4408920985006262e-16
+neutral,lambda_p,signed cosine vs absolute cosine on sampled ranges,0
+neutral,Ree,Phi_1 affine reflection,3.5527136788005009e-15
+neutral,Ree,signed cosine vs absolute cosine on sampled ranges,0
+neutral,Rg,Phi_1 affine reflection,8.8817841970012523e-16
+neutral,Rg,signed cosine vs absolute cosine on sampled ranges,0
+charged,lambda_c,Phi_1 affine reflection,5.3290705182007514e-15
+charged,lambda_c,signed cosine vs absolute cosine on sampled ranges,0
+charged,l,Phi_1 affine reflection,9.7699626167013776e-15
+charged,l,signed cosine vs absolute cosine on sampled ranges,0
+charged,m,Phi_1 affine reflection,6.6613381477509392e-16
+charged,m,signed cosine vs absolute cosine on sampled ranges,0
+charged,lambda_p,Phi_1 affine reflection,8.8817841970012523e-16
+charged,lambda_p,signed cosine vs absolute cosine on sampled ranges,0
+charged,Ree,Phi_1 affine reflection,7.1054273576010019e-15
+charged,Ree,signed cosine vs absolute cosine on sampled ranges,0
+charged,Rg,Phi_1 affine reflection,1.7763568394002505e-15
+charged,Rg,signed cosine vs absolute cosine on sampled ranges,0
+response,lambda_c,Phi_1 affine reflection,5.3290705182007514e-15
+response,lambda_c,signed cosine vs absolute cosine on sampled ranges,0
+response,l,Phi_1 affine reflection,5.3290705182007514e-15
+response,l,signed cosine vs absolute cosine on sampled ranges,0
+response,m,Phi_1 affine reflection,4.4408920985006262e-16
+response,m,signed cosine vs absolute cosine on sampled ranges,0
+response,lambda_p,Phi_1 affine reflection,7.7715611723760958e-16
+response,lambda_p,signed cosine vs absolute cosine on sampled ranges,0
+response,Ree,Phi_1 affine reflection,4.4408920985006262e-15
+response,Ree,signed cosine vs absolute cosine on sampled ranges,0
+response,Rg,Phi_1 affine reflection,8.8817841970012523e-16
+response,Rg,signed cosine vs absolute cosine on sampled ranges,0

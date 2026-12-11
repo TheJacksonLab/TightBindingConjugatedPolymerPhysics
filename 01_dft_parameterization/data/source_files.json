@@ -1,0 +1,104 @@
+{
+  "files": [
+    {
+      "path": "orca_examples/PT/neutral/optimization/geoopt.in",
+      "bytes": 110,
+      "sha256": "1bb277a11af6b88fea2b5e2e21ed014a66ffdce9851820489e191d5ffaa53a97"
+    },
+    {
+      "path": "orca_examples/PT/neutral/optimization/geoopt.out",
+      "bytes": 889560,
+      "sha256": "cc8dc6269243591efdbd44a0f50c41268269d160a0a458073acc85b253a08b35"
+    },
+    {
+      "path": "orca_examples/PT/neutral/optimization/orca.sh",
+      "bytes": 222,
+      "sha256": "08855d2eb8f28738ea37f01c31005117c2b80df4a2648dba25e15926ea8438f9"
+    },
+    {
+      "path": "orca_examples/PT/neutral/optimization/geo_opt.xyz",
+      "bytes": 3358,
+      "sha256": "f22d9253198fd9ce20892ad1d6555b6eeb50581bba8e0f8c959493b0135572bc"
+    },
+    {
+      "path": "orca_examples/PT/neutral/optimization/02.xyz",
+      "bytes": 2206,
+      "sha256": "cf1173abc3457c935350dba55241c4ea99dc355ca7a7b946dae179d84148f4ec"
+    },
+    {
+      "path": "orca_examples/PT/neutral/scan/scan.in",
+      "bytes": 154,
+      "sha256": "b90631908dd5243d132a2132f77f3c874695319b991102bb7a421be71a533641"
+    },
+    {
+      "path": "orca_examples/PT/neutral/scan/scan.out",
+      "bytes": 468653,
+      "sha256": "481a0afc19ea8e11eec2743c2244edbb99303572cf4b240ab60a745bab3f95cc"
+    },
+    {
+      "path": "orca_examples/PT/neutral/scan/0.xyz",
+      "bytes": 2535,
+      "sha256": "ee9add3cd35bf917a9a552b365a63f2398d12f4e363ece7881dc363e8b6aab41"
+    },
+    {
+      "path": "orca_examples/PT/neutral/scan/scan_dih.xyz",
+      "bytes": 3359,
+      "sha256": "9b8f4688f498578055e02f2224622a01cff9393511f046109e85c9f88e9a88a3"
+    },
+    {
+      "path": "orca_examples/PT/charge/optimization/geoopt.in",
+      "bytes": 117,
+      "sha256": "9721b3ccbb8c52cdc5b655a5d1139b6db3210c2d34a0df5c891838b2ef71e8d4"
+    },
+    {
+      "path": "orca_examples/PT/charge/optimization/geoopt.out",
+      "bytes": 1095762,
+      "sha256": "f00f62a21baafefee1a704222660d6a8290d313181d45dde7ec2fca35a1f85c1"
+    },
+    {
+      "path": "orca_examples/PT/charge/optimization/orca.sh",
+      "bytes": 233,
+      "sha256": "c2b53cad25cb93499e1c9f9b44e5fe80b053f77d2adf9ee8ec2f02b07cd67a41"
+    },
+    {
+      "path": "orca_examples/PT/charge/optimization/geo_opt.xyz",
+      "bytes": 3358,
+      "sha256": "c7a871719fcfff91fd5d240fe6ab072da7eb06554798c5239b86d7b6a7903fae"
+    },
+    {
+      "path": "orca_examples/PT/charge/optimization/6p.xyz",
+      "bytes": 2230,
+      "sha256": "99a138b2ec867c6ff2e66af5ac434db06636b713dbf17890914fcb8fb7140cd2"
+    },
+    {
+      "path": "orca_examples/PT/charge/scan/scan.in",
+      "bytes": 154,
+      "sha256": "7bc37d5ae7761b3bddf3172cd9fb745b9950aa90952ed017a8eb51b3d0db0eb9"
+    },
+    {
+      "path": "orca_examples/PT/charge/scan/scan.out",
+      "bytes": 335523,
+      "sha256": "a1ddc77b836b1d711a469c2f4da4e02d5ea5025ee9e9a8266d8f44c3c6c5f6c1"
+    },
+    {
+      "path": "orca_examples/PT/charge/scan/0.xyz",
+      "bytes": 2535,
+      "sha256": "f3bae1e581153b96c2f978c300ce5c3af1210922e17f4a5432ddf7e6a1089c42"
+    },
+    {
+      "path": "orca_examples/PT/charge/scan/scan_dih.xyz",
+      "bytes": 3359,
+      "sha256": "7badad58321c8ca2ce0ce6e510c7259a8b39197986df7b22297556a1ef1654b7"
+    },
+    {
+      "path": "raw_scans/P34DMOT/charge/11.out",
+      "bytes": 829940,
+      "sha256": "dbd11e13560b21b9718db2804f323e5b79af39d602c341d8917af5653aff61e3"
+    },
+    {
+      "path": "raw_scans/P34DMOT/charge/11.xyz",
+      "bytes": 6959,
+      "sha256": "2bf7033260907cac8933721b3ee2639dd4ab72dd71d883f047a06b998fbc5eb4"
+    }
+  ]
+}

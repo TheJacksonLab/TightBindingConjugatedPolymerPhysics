@@ -1,0 +1,11 @@
+{
+  "component_coefficient_rows": 33624,
+  "transformation_coefficient_rows": 2808,
+  "warning_count": 18,
+  "source_sha256": {
+    "03_grid_pls/src/_tbmd_pls/sensitivity.py": "9839df67fe721210038d03c13bb7317ba8e46f737650562c949f605cca39538d",
+    "03_grid_pls/src/_tbmd_pls/pls.py": "dd8ae46761337d3fdd8d926f3408767c3c40ad7d2f01b0cd70d51a9e2fb53f89",
+    "03_grid_pls/src/_tbmd_pls/datasets.py": "50f5eaa8a077fdc55715da16def767f0735f09b3e52fd1b34ee75d8579f5f5a0"
+  },
+  "dataset_sha256": "5e4885407e4eccdcdc8973b7bcd544b151bbd1f2e7a300ece69475de534e740c"
+}

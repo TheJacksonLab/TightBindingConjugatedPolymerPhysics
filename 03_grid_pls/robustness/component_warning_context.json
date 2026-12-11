@@ -1,0 +1,41 @@
+[
+  {
+    "dataset": "response",
+    "property": "lambda_p",
+    "target_scale": "difference",
+    "phi": "abs_cos",
+    "drop": "none",
+    "components": 7,
+    "fold": 3,
+    "coefficient_finite": true,
+    "prediction_finite": true,
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in divide"
+  },
+  {
+    "dataset": "response",
+    "property": "lambda_p",
+    "target_scale": "difference",
+    "phi": "abs_cos",
+    "drop": "none",
+    "components": 7,
+    "fold": 4,
+    "coefficient_finite": true,
+    "prediction_finite": true,
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in divide"
+  },
+  {
+    "dataset": "response",
+    "property": "lambda_p",
+    "target_scale": "ratio",
+    "phi": "raw",
+    "drop": "Epi",
+    "components": 6,
+    "fold": 0,
+    "coefficient_finite": true,
+    "prediction_finite": true,
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in divide"
+  }
+]

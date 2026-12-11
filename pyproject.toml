@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tbmd-polymer-pls"
+version = "0.1.0"
+description = "DFT-based parameterization, TBMD simulations and trajectory analysis, and PLS analysis of a polymer parameter grid"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "pandas>=2.2", "numba>=0.61", "scikit-learn>=1.6", "matplotlib>=3.9", "threadpoolctl>=3"]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4", "nbformat>=5", "nbclient>=0.10", "ipykernel>=6"]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["tbmd", "_tbmd_dft", "_tbmd_pls"]
+
+[tool.setuptools.package-dir]
+tbmd = "02_tbmd_simulation/src/tbmd"
+_tbmd_dft = "01_dft_parameterization/src/_tbmd_dft"
+_tbmd_pls = "03_grid_pls/src/_tbmd_pls"
+
+[tool.pytest.ini_options]
+pythonpath = ["01_dft_parameterization/src", "02_tbmd_simulation/src", "03_grid_pls/src"]
+testpaths = ["01_dft_parameterization/tests", "02_tbmd_simulation/tests", "03_grid_pls/tests"]

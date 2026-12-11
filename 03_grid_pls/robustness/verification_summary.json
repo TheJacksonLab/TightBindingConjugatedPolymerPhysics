@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "cases": 18,
+  "transformation_candidates": 432,
+  "component_configurations": 960,
+  "outer_selections": 90,
+  "max_equivalence_error": 9.769962616701376e-15
+}

@@ -1,0 +1,53 @@
+{
+  "n_components": 2,
+  "bootstrap_replicates": 200,
+  "surface_fold_seed": 20261004,
+  "absolute_target_scales": {
+    "lambda_c": "raw",
+    "l": "raw",
+    "m": "log10",
+    "lambda_p": "log10",
+    "Ree": "raw",
+    "Rg": "raw"
+  },
+  "response_target_scales": {
+    "lambda_c": "difference",
+    "l": "difference",
+    "m": "log_ratio",
+    "lambda_p": "log_ratio",
+    "Ree": "difference",
+    "Rg": "difference"
+  },
+  "opls_descriptors": [
+    "Phi_1",
+    "Phi_2",
+    "Ed",
+    "Eb",
+    "Epi"
+  ],
+  "coordinate_definitions": {
+    "Phi_1": "phi2_code (manuscript Phi1, 130-180 degrees)",
+    "Phi_2": "phi1_code (manuscript Phi2, 0-50 degrees)",
+    "Ed": "raw",
+    "Eb": "raw",
+    "Epi": "raw signed E(0)-E(pi)",
+    "t0": "raw signed hopping",
+    "Theta_d": "raw chain_theta"
+  },
+  "additional_descriptors": {
+    "neutral_orientation": [],
+    "neutral_structure": [
+      "Theta_d"
+    ],
+    "charge_and_response_orientation": [
+      "t0"
+    ],
+    "charge_and_response_structure": [
+      "t0",
+      "Theta_d"
+    ]
+  },
+  "validation": "Fixed final settings, five held-out surface folds; internal validation after model development, not an external test.",
+  "bootstrap": "200 shared surface resamples; conditional descriptor stability, not simulation uncertainty or full post-selection inference.",
+  "plotting": "Unsmoothed observed-target scatter on each model's own two PLS scores. No common axes assumed across models."
+}
