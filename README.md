@@ -2,7 +2,7 @@
 
 This repository provides the code and data supporting the manuscript *Molecular Controls of Doping-Induced Chain Stiffness in Conjugated Polymers*. It contains density functional theory (DFT) torsional scans and fitting scripts, a tight-binding molecular dynamics (TBMD) driver with trajectory analysis, and the parameter-grid dataset and notebook for partial least squares (PLS) regression.
 
-Manuscript DOI: `DOI_PLACEHOLDER` (to be added upon publication).
+Manuscript DOI: [10.1021/acs.jpclett.6c03812](https://doi.org/10.1021/acs.jpclett.6c03812).
 
 ## Study workflow
 
